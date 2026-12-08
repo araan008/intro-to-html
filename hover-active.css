@@ -1,0 +1,60 @@
+.SUBSCRIBE-button{
+    background-color: red;
+    color: white;
+    border: none;
+    height: 36px;
+    width:105px;
+    border-radius:6px;
+    margin: 2px;
+    cursor: pointer;
+}
+.SUBSCRIBE-button:hover{
+    background-color:maroon; 
+    color:grey;
+}.SUBSCRIBE-button:active{ 
+    background-color:brown;
+    color:ghostwhite;
+}  
+
+
+.JOIN-button{
+    background-color:white;
+    border-style:solid;
+    border-width:2px;
+    color: blue;
+    border-color: rgb(76, 76, 244);
+    border-radius:2px;
+    cursor: pointer;
+    height:36px;
+    width:60px;
+    margin:1px;
+}
+.JOIN-button:hover{
+    background-color:rgb(87, 87, 252);
+    border-color: none;
+    color:whitesmoke;
+    }.JOIN-button:active{
+    background-color:rgb(2, 2, 131);
+    color:black;
+} 
+
+
+.Tweet-button{
+    color: white;
+    background-color: rgb(2,137,255,0.896);
+    border: none;
+    border-radius: 18px;
+    height: 36px;
+    width: 80px;
+    font-weight: bold;
+    font-size: medium;
+    margin: 1px;
+    cursor: pointer;
+}
+.Tweet-button:hover{
+    background-color: darkblue;
+    color:black
+}.Tweet-button:active{
+    background-color: black;
+    color: blue;
+}
